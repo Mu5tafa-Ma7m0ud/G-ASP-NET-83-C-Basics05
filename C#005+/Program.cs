@@ -59,6 +59,14 @@
             string genreName = genre.ToString();
             Console.WriteLine(genreName);                   // Fiction
             #endregion
+            #region Question08
+            // Question 8
+            // Given string genreText = "Science";, convert it into a Genre value
+            // using Enum.Parse() and print the result.
+            string genreText = "Science";
+            Genre parsed = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(parsed);                      // Science
+            #endregion
         }
     }
 }
