@@ -20,7 +20,13 @@
             // Print it from Main. Does it compile? Why?
             // Answer: yes, because internal members are accessible anywhere
             // in the same assembly.
-            Console.WriteLine(book.copiesInStock);          
+            Console.WriteLine(book.copiesInStock);
+            #endregion
+            #region Question03
+            // Question 3
+            // Add a public string Title; field to Book. Set it and print it from Main.
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);                  
             #endregion
         }
     }
