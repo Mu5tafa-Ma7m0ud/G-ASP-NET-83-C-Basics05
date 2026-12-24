@@ -51,6 +51,14 @@
             Genre fromNumber = (Genre)genreNumber;
             Console.WriteLine(fromNumber);                  // NonFiction
             #endregion
+            #region Question07
+            // Question 7
+            // Given Genre genre = Genre.Fiction;, convert it into a string
+            // using ToString() and print it.
+            Genre genre = Genre.Fiction;
+            string genreName = genre.ToString();
+            Console.WriteLine(genreName);                   // Fiction
+            #endregion
         }
     }
 }
